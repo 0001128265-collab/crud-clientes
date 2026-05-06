@@ -1,0 +1,29 @@
+.col-12{
+    width: 100%;
+    font-size: 20px;
+    font-weight: 500;
+    color: #0791a9;
+    margin: 0;
+    text-align: center;  
+    display: center;
+    border: 0;
+    margin-bottom: 0;
+    
+}
+
+.Card{
+    font-size: 15px;
+    font-weight: bold;
+    color: #000000;
+    padding: 10px 5px;
+    margin: 10;
+    align-items: center;
+    justify-content: left;
+
+        &:hover{
+        transition: 1s linear all;
+        background: #d1d1d1d7;
+        cursor: pointer;
+    }
+
+}

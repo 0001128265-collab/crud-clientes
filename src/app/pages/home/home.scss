@@ -52,10 +52,19 @@
 
 .info-spinner{
     font-size: 14px;
-    font-weight: 500;
-    color: #0791a9;
+    font-weight: bold;
+    color: #cccaca;
+    padding: 14px 24px;
     margin: 0;
-    text-align: center;  
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    transition: 0.3s linear all;
+
+    &:hover{
+        background: #5c5b5b;
+        cursor: pointer;
+    }
 }
 
 

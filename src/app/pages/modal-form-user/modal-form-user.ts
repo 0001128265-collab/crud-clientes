@@ -11,6 +11,10 @@ import { MatDialogRef } from '@angular/material/dialog';
 export class ModalFormUser {
   formUser: FormGroup;
 
+    applyFilter(event: Event) {
+    const filterValue = (event.target as HTMLInputElement).value;
+  }
+
   constructor(
     public dialogRef: MatDialogRef<ModalFormUser>,
     private formBuilder: FormBuilder){}

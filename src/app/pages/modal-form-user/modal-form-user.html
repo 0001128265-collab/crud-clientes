@@ -1,1 +1,123 @@
-<p>modal-form-user works!</p>
+<div class="container">
+    <h1 class="titulo">Cadastro de Clientes</h1>
+    <h2 class="subtitulo">Preencha o formulário com os dados do cliente</h2>
+
+    <!-- área de fomulários com inputs -->
+    <form class="row" [formGroup]="formUser">
+        <div class="col-12">
+            <!-- inserir os inputs @angular -->
+            <!-- angular material -->
+
+            <!-- Complemento -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Complemento</mat-label>
+                <input class="Card" type="text" matInput formUser="compl" placeholder="compl">
+                @if (formUser.controls['compl'].valid) {
+                    <mat-error>Complemento inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Status -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Status</mat-label>
+                <input class="Card" type="text" matInput formUser="status" placeholder="status">
+                @if (formUser.controls['status'].valid) {
+                    <mat-error>Status inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Bairro -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Bairro</mat-label>
+                <input class="Card" type="text" matInput formUser="bairro" placeholder="bairro">
+                @if (formUser.controls['bairro'].valid) {
+                    <mat-error>Bairro inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Num -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Num</mat-label>
+                <input class="Card" type="text" matInput formUser="num" placeholder="num">
+                @if (formUser.controls['num'].valid) {
+                    <mat-error>Numero inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Rua -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Rua</mat-label>
+                <input class="Card" type="text" matInput formUser="rua" placeholder="rua">
+                @if (formUser.controls['rua'].valid) {
+                    <mat-error>local inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- CEP -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Cep</mat-label>
+                <input class="Card" type="text" matInput formUser="cep" placeholder="cep">
+                @if (formUser.controls['cep'].valid) {
+                    <mat-error>Cep inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Fone -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Fone</mat-label>
+                <input class="Card" type="text" matInput formUser="fone" placeholder="fone">
+                @if (formUser.controls['fone'].valid) {
+                    <mat-error>telefone inválido</mat-error>
+                }
+            </mat-form-field>
+
+            <!-- Estado -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Estado</mat-label>
+                <input class="Card" type="text" matInput formUser="estado" placeholder="estado">
+                @if (formUser.controls['estado'].valid) {
+                    <mat-error>local inválido</mat-error>
+                }
+            </mat-form-field>
+            
+
+            <!-- Cidade -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Cidade</mat-label>
+                <input class="Card" type="text" matInput formUser="cidade" placeholder="cidade">
+                @if (formUser.controls['cidade'].valid) {
+                    <mat-error>localizaçaõ inválida</mat-error>
+                }
+            </mat-form-field>
+            
+
+            <!-- CPF -->
+            <mat-form-field class="example-full-width">
+                <mat-label>CPF</mat-label>
+                <input class="Card" type="text" matInput formUser="cpf" placeholder="000.000.00-00">
+                @if (formUser.controls['cpf'].valid) {
+                    <mat-error>CPF inválido</mat-error>
+                }
+            </mat-form-field>
+            <!-- nome -->
+            <mat-form-field class="example-full-width">
+                <mat-label>Nome</mat-label>
+                <input class="Card" type="text" matInput formUser="name" placeholder="nome do cliente">
+                @if (formUser.controls['name'].valid) {
+                <mat-error>Digite um nome válido</mat-error>    
+                }
+            
+            </mat-form-field>
+            <!-- email -->
+            <mat-form-field class="example-full-width">
+                <mat-label>E-mail</mat-label>
+                <input class="Card" type="email" matInput formUser="email" placeholder="email@">
+                @if (formUser.controls['email'].valid) {
+                    <mat-error>Digite um email válido</mat-error>
+                }
+            </mat-form-field>
+            <!--  -->
+        </div>
+
+    </form>
+</div>
